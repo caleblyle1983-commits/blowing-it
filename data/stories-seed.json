@@ -1,0 +1,202 @@
+[
+  {
+    "id": "s1",
+    "title": "Investment Panic",
+    "category": "Financial",
+    "failure": "I panicked during a market dip and sold my index funds at a loss.",
+    "lesson_learned": "Staying invested during downturns and focusing on long-term goals reduces emotional reaction risk.",
+    "anonymous": false,
+    "username": "alex",
+    "created_at": "2026-03-01T10:20:00Z"
+  },
+  {
+    "id": "s2",
+    "title": "Missed College Deadline",
+    "category": "School",
+    "failure": "I missed the scholarship application deadline because I relied only on email reminders.",
+    "lesson_learned": "Use a trusted planning system and set multiple reminders; treat deadlines as immovable commitments.",
+    "anonymous": true,
+    "username": "",
+    "created_at": "2026-03-02T11:00:00Z"
+  },
+  {
+    "id": "s3",
+    "title": "Startup Overcommit",
+    "category": "Business",
+    "failure": "I took too many client promises in month one and missed important deliverables.",
+    "lesson_learned": "Scope realistically, communicate constraints early, and underpromise before overdelivering.",
+    "anonymous": false,
+    "username": "maria",
+    "created_at": "2026-03-03T09:30:00Z"
+  },
+  {
+    "id": "s4",
+    "title": "Relationship Ghosting",
+    "category": "Relationships",
+    "failure": "I ghosted someone when things got uncomfortable, causing more hurt and uncertainty.",
+    "lesson_learned": "Clear, honest communication is a sign of maturity and preserves dignity for both people.",
+    "anonymous": true,
+    "username": "",
+    "created_at": "2026-03-04T08:15:00Z"
+  },
+  {
+    "id": "s5",
+    "title": "Public Speech Freeze",
+    "category": "Public Events",
+    "failure": "During a conference Q&A, I froze and lost my train of thought.",
+    "lesson_learned": "Practice your message, use a small prompt list, and accept imperfection in live moments.",
+    "anonymous": false,
+    "username": "jordan",
+    "created_at": "2026-03-05T14:22:00Z"
+  },
+  {
+    "id": "s6",
+    "title": "Family Budget Fight",
+    "category": "Family",
+    "failure": "I tried to fix household spending by lecturing rather than collaborating.",
+    "lesson_learned": "Frame financial decisions as shared goals and ask for input instead of issuing orders.",
+    "anonymous": true,
+    "username": "",
+    "created_at": "2026-03-06T16:10:00Z"
+  },
+  {
+    "id": "s7",
+    "title": "Dating Profile Dishonesty",
+    "category": "Dating",
+    "failure": "I exaggerated my social life, then felt guilty when meeting someone in person.",
+    "lesson_learned": "Authenticity builds trust: present your real self to attract healthier matches.",
+    "anonymous": false,
+    "username": "sam",
+    "created_at": "2026-03-07T12:45:00Z"
+  },
+  {
+    "id": "s8",
+    "title": "Work Email Tone",
+    "category": "Work",
+    "failure": "I sent an annoyed email and it damaged a key cross-team relationship.",
+    "lesson_learned": "Pause before sending, read aloud, and choose constructive language in stressful communication.",
+    "anonymous": false,
+    "username": "lara",
+    "created_at": "2026-03-08T10:40:00Z"
+  },
+  {
+    "id": "s9",
+    "title": "Sexual Consent Mishap",
+    "category": "Sexual",
+    "failure": "I assumed consent instead of checking in and made my partner uncomfortable.",
+    "lesson_learned": "Always confirm consent and respect boundaries; it strengthens trust and safety.",
+    "anonymous": true,
+    "username": "",
+    "created_at": "2026-03-09T19:05:00Z"
+  },
+  {
+    "id": "s10",
+    "title": "Friend Burnout",
+    "category": "Friends",
+    "failure": "I kept saying yes to last-minute plans and neglected my own wellbeing.",
+    "lesson_learned": "Learn to say no kindly and protect your energy so relationships stay sustainable.",
+    "anonymous": false,
+    "username": "nina",
+    "created_at": "2026-03-10T08:30:00Z"
+  },
+  {
+    "id": "s11",
+    "title": "Credit Card Overload",
+    "category": "Financial",
+    "failure": "I used multiple cards for convenience and lost track of monthly payments.",
+    "lesson_learned": "Consolidate payments, automate bills, and review statements weekly to stay in control.",
+    "anonymous": false,
+    "username": "tom",
+    "created_at": "2026-03-11T13:50:00Z"
+  },
+  {
+    "id": "s12",
+    "title": "Late Final Project",
+    "category": "School",
+    "failure": "I underestimated research time and submitted a rushed project with low effort.",
+    "lesson_learned": "Break large assignments into weekly tasks and get feedback early.",
+    "anonymous": false,
+    "username": "paige",
+    "created_at": "2026-03-12T15:10:00Z"
+  },
+  {
+    "id": "s13",
+    "title": "Marketing Launch Flop",
+    "category": "Business",
+    "failure": "We launched without validating our message and had very low engagement.",
+    "lesson_learned": "Test your core message with real users before spending your full budget.",
+    "anonymous": true,
+    "username": "",
+    "created_at": "2026-03-13T09:15:00Z"
+  },
+  {
+    "id": "s14",
+    "title": "Hard Breakup Reply",
+    "category": "Relationships",
+    "failure": "I replied angrily to a breakup text and almost made a bad choice.",
+    "lesson_learned": "Give yourself space before responding; clarity grows from calm reflection.",
+    "anonymous": false,
+    "username": "ana",
+    "created_at": "2026-03-14T21:00:00Z"
+  },
+  {
+    "id": "s15",
+    "title": "Public Protest Mistake",
+    "category": "Public Events",
+    "failure": "I posted an unverified rumor during a public event and hurt my credibility.",
+    "lesson_learned": "Confirm facts before sharing and focus on amplified voices over rumors.",
+    "anonymous": true,
+    "username": "",
+    "created_at": "2026-03-15T17:30:00Z"
+  },
+  {
+    "id": "s16",
+    "title": "Family Promise Missed",
+    "category": "Family",
+    "failure": "I promised to help my sibling move but backed out at the last minute.",
+    "lesson_learned": "Honor your commitments or communicate changes early with a concrete alternative.",
+    "anonymous": false,
+    "username": "omar",
+    "created_at": "2026-03-16T12:20:00Z"
+  },
+  {
+    "id": "s17",
+    "title": "Dating Red Flag",
+    "category": "Dating",
+    "failure": "I ignored repeated cancelations and kept investing emotionally.",
+    "lesson_learned": "Notice patterns early and treat consistent actions as true signals.",
+    "anonymous": false,
+    "username": "mia",
+    "created_at": "2026-03-17T10:55:00Z"
+  },
+  {
+    "id": "s18",
+    "title": "Work Presentation Cramp",
+    "category": "Work",
+    "failure": "I didn’t rehearse the final slides and relied on notes I couldn’t find.",
+    "lesson_learned": "Rehearse the full flow, and keep key points in your own words rather than reading.",
+    "anonymous": true,
+    "username": "",
+    "created_at": "2026-03-18T08:10:00Z"
+  },
+  {
+    "id": "s19",
+    "title": "Peer Pressure in Friends",
+    "category": "Friends",
+    "failure": "I joined an expensive activity to fit in and later regretted the debt.",
+    "lesson_learned": "Respect your boundaries and speak up when choices don’t align with your values.",
+    "anonymous": false,
+    "username": "leo",
+    "created_at": "2026-03-19T20:20:00Z"
+  },
+  {
+    "id": "s20",
+    "title": "Implicit Bias Slip",
+    "category": "Public Events",
+    "failure": "I made a quick judgement about someone at an event and later learned I was wrong.",
+    "lesson_learned": "Use curiosity, not assumptions; ask questions before forming conclusions.",
+    "anonymous": false,
+    "username": "nora",
+    "created_at": "2026-03-20T15:45:00Z"
+  }
+]
